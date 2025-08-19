@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Acessível</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #141414;
+      color: #fff;
+    }
+
+    header {
+      background-color: #000;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    nav a:focus {
+      outline: 3px solid #e50914;
+      outline-offset: 2px;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: #222;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card button {
+      width: 100%;
+      padding: 0.5rem;
+      background: #e50914;
+      border: none;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .card button:focus {
+      outline: 3px solid #fff;
+      outline-offset: -3px;
+    }
+
+    .btn-skip {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      background: #e50914;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      z-index: 100;
+    }
+
+    .btn-skip:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Link para pular direto para o conteúdo -->
+  <a href="#conteudo" class="btn-skip">Pular para o conteúdo</a>
+
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Logo da Netflix">
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#series">Séries</a></li>
+        <li><a href="#filmes">Filmes</a></li>
+        <li><a href="#novidades">Novidades</a></li>
+        <li><a href="#minha-lista">Minha Lista</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <h1>Bem-vindo ao Netflix Acessível</h1>
+    <p>Aqui você encontra séries e filmes com navegação inclusiva.</p>
+
+    <section id="destaques">
+      <h2>Filmes em Destaque</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/000000/ffffff?text=Filme+1" alt="Capa do Filme 1">
+          <button aria-label="Adicionar Filme 1 à lista">+ Minha Lista</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/111111/ffffff?text=Filme+2" alt="Capa do Filme 2">
+          <button aria-label="Adicionar Filme 2 à lista">+ Minha Lista</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/222222/ffffff?text=Filme+3" alt="Capa do Filme 3">
+          <button aria-label="Adicionar Filme 3 à lista">+ Minha Lista</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="series">
+      <h2>Séries</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/333333/ffffff?text=Série+1" alt="Capa da Série 1">
+          <button aria-label="Adicionar Série 1 à lista">+ Minha Lista</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/444444/ffffff?text=Série+2" alt="Capa da Série 2">
+          <button aria-label="Adicionar Série 2 à lista">+ Minha Lista</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150/555555/ffffff?text=Série+3" alt="Capa da Série 3">
+          <button aria-label="Adicionar Série 3 à lista">+ Minha Lista</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto feito para a Aula 5 - Acessibilidade na Web (Alura)</p>
+  </footer>
+</body>
+</html>
